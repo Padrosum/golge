@@ -40,7 +40,7 @@ Arşivi çıkar. Linux'ta Gölge, Windows'ta Gölge.exe dosyasını aç. Linux d
 
 ## Kaynaklar
 
-Godot ve bileşenlerinin bildirimleri GODOT-LICENSES.txt içinde. Oyun görüntüleri ve sahne geometrisi bu proje için üretildi. Doku ve temel seslerin üretim kodu kaynak projede assets.py içinde. “Gelme!” yerel EMA ses motorundan alındı, FFmpeg ile perdesi düşürüldü ve yankı eklendi. Ses modeli ve sesin yeniden dağıtım koşulları doğrulanmadı. Paketler deneme amaçlıdır.
+Godot ve bileşenlerinin bildirimleri GODOT-LICENSES.txt içinde. Oyun görüntüleri ve sahne geometrisi bu proje için üretildi. Doku ve temel seslerin üretim kodu kaynak projede assets.py içinde. “Gelme!” yerel EMA ses motorundan alındı, FFmpeg ile perdesi düşürüldü ve yankı eklendi. Bu ses yapay zekâ ile üretilmiştir. [EMA Lightning](https://huggingface.co/canberkkkkkk/ema-lightning) kodu ve ağırlıkları Apache 2.0 lisanslıdır. Pakete yalnızca işlenmiş ses eklendi. Paketler deneme amaçlıdır.
 
 ## RC2
 - F8 ile tur özeti. İlk vana, ilk görünme, fenerle ilk durdurma ve yakalanma konumu. Özet o turda kalır.

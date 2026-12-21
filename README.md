@@ -22,6 +22,8 @@ Karasu Pompa İstasyonu’nun 42 metre altında su yükseliyor. Üç vanayı aç
 | G · H | Performans modu · Azaltılmış efektler |
 | F8 | Tur özetini aç veya kapat |
 
+“Gelme!” repliği yapay zekâ ile üretilmiştir. [EMA Lightning](https://huggingface.co/canberkkkkkk/ema-lightning) kullanıldı.
+
 Oyun ani sesler ve titreşen ışıklar içerir. [Hikâyede](game/HIKAYE.md) final anlatılıyor.
 
 <details>
